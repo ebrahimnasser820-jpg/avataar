@@ -1,276 +1,100 @@
-    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Outfit:wght@100..900&family=Poppins:ital,wght@1,700&family=Roboto:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+*{
+     font-family: "Ubuntu", sans-serif;
+     padding: 0;
+     margin: 0;
+}
 
-    * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-        scroll-behavior: smooth;
-        font-family: "poppins", serif;
-    }
+a{
+    color: #fff;
+    text-decoration: none;
+}
 
-    body {
-        background-color: #222831;
-    }
+body{
+    background-image: linear-gradient(to right, #01022d,#000);;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    background-image:
 
-    header {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        margin: 2rem auto;
-        max-width: 1200px;
-        text-transform: capitalize;
-    }
+    linear-gradient(to right,#01022de5 30%,#000000d5),
+    url(./imge/images.jpg)
+    ;
+        background-position: center;
+    width: 90%;
+        background-size: cover;
 
-    header nav ul {
-        display: flex;
-        list-style-type: none;
-        gap: 2rem;
-    }
+    height: 640px;
+}
+.container:hover{
+    background-image:
 
-    header nav ul li a {
-        text-decoration: none;
-        color: #eeeeee;
-        font-size: 1.2rem;
-        transition: all 0.3s ease-in-out;
-    }
+    linear-gradient(to right,#01022de5 50%,transparent),
+    url(./imge/images.jpg)
+    ;
+    background-size: cover;
+    background-position: center;
+    width: 90%;
+    height: 640px;
+}
 
-    header nav ul li a:hover {
-        color: #00adb5;
-    }
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+.logo{
+font-size: 30px;
+text-transform: uppercase;
+}
+ul{
+    list-style: none;
+    display: flex;
+    justify-content:space-evenly;
+    width: 60%;
 
-    hr {
-        opacity: 10%;
-    }
+}
 
+ul a{
+    border-bottom:2px solid transparent ;
+}
 
-    .hero {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        margin: 5rem auto;
-        max-width: 1200px;
-    }
+ul a:hover{
+    border-bottom:2px solid white ;
+}
 
-    .arrow {
-        position: absolute;
-        transform: translateX(-5.5rem)translateY(1.5rem);
-    }
+.content{
+    width: 50%;
+    margin-top: 50px;
+    padding: 30px;
+    color: white;
+}
 
-    .herosub {
-        display: flex;
-        flex-direction: column;
-        gap: 0.5rem;
-    }
+.content h2{
+    font-size: 100px;
+    text-transform: uppercase;
+}
+.content p{
+    letter-spacing: 3px;
+    width: 400px;
+    padding: 20px 0;
+}
 
-    .name {
-        font-size: 3rem;
-        color: #eeeeee;
-    }
+.content button{
+    font-size: 30px;
+    padding: 6px 10px;
+    border-radius: 10px;
+    border: 2px solid transparent;
+    cursor: pointer;
+}
 
-    .title {
-        font-size: 4rem;
-        color: #00adb5;
-    }
-
-    .herocv-img {
-        margin-top: 5px;
-    }
-
-    .herocv {
-        background-color: rgba(57, 62, 70, 0.5);
-        padding: 10px;
-        border-radius: 20px;
-        align-items: center;
-        color: #eeeeee;
-        text-decoration: none;
-    }
-    .herocv:hover{
-        color: #00adb5;
-    }
-
-    .heroBtns {
-        margin-top: 2.9rem;
-        margin-bottom: 2rem;
-    }
-
-    .herome {
-        cursor: context-menu;
-        background-color: #00adb5;
-        color: #eeeeee;
-        border-radius: 24px;
-        text-decoration: none;
-        padding: 0.5rem 1.5rem;
-        text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
-    }
-
-
-    .aboutMy {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        margin: 5rem auto;
-        gap: 10rem;
-        max-width: 1200px;
-        text-transform: capitalize;
-    }
-
-    .textcontainer {
-        display: flex;
-        flex-direction: column;
-    }
-
-    .texttitle {
-        display: flex;
-        gap: 1rem;
-
-    }
-
-    .texttitle h1 {
-        font-size: 3rem;
-        color: #eeeeee;
-
-    }
-
-    .texttitle h1:nth-child(2) {
-        color: #00adb5;
-
-    }
-
-
-    .aboutmepar {
-        color: rgba(238, 238, 238, 0.75);
-        /* font-size:1.2rem; */
-        text-align: justify;
-    }
-
-
-    .abouttitle {
-        color: #00adb5;
-    }
-
-    .works {
-        background-image: url(asset/svg/background.svg);
-        padding: 10rem;
-        margin: 5rem 0rem;
-    }
-
-    .workscontainer {
-        display: flex;
-        flex-direction: column;
-        justify-content: space-around;
-        align-items: left;
-        margin: 5rem auto;
-        max-width: 1200px;
-    }
-
-    .projecttitle {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        gap: 5px;
-        font-size: 2rem;
-    }
-
-
-
-    .works ul {
-        flex-wrap: wrap;
-        display: flex;
-        justify-content: space-between;
-        list-style-type: none;
-        align-items: center;
-        gap: 10px;
-    }
-
-    .works li {
-        border-radius: 16px;
-        background-color: rgba(57, 62, 70, 0.5);
-        backdrop-filter: blur(4px);
-        padding: 1rem 4rem;
-    }
-
-    .works ul li a img {
-        width: 200px;
-        height: 200px;
-        object-fit: contain;
-        transition: scale 0.2s ease;
-    }
-
-    .works ul li a img:hover {
-        scale: 1.5;
-    }
-
-
-    footer {
-
-        gap: 2rem;
-        display: flex;
-        flex-direction: column;
-        justify-content: space-around;
-        align-items: center;
-        margin: 5rem auto;
-        max-width: 1200px;
-    }
-
-    .emailandphon {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 10px;
-        margin-right: 110px;
-    }
-
-    .contanertitle {
-        gap: 1rem;
-    }
-
-    .contanerdiv {
-        flex-wrap: wrap;
-        display: flex;
-        align-items: center;
-    }
-
-    .emailandphon-1 {
-        font-size: 1.5rem;
-    }
-
-    .contanertitle {
-        display: flex;
-    }
-
-
-    .color {
-        color: #00adb5;
-    }
-
-
-    .contactme nav {
-        flex-wrap: wrap;
-        display: flex;
-        align-items: center;
-        gap: 2rem;
-    }
-
-    .contactme nav a {
-        margin-top: 10px;
-        width: 60px;
-        height: 60px;
-        background-color: rgba(57, 62, 70, 0.5);
-        border-radius: 40px;
-        text-decoration: none;
-        transition: scale 1s ease;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        transition: all .5s ease;
-    }
-
-    .contactme nav a:hover {
-        scale: 1.2;
-    }
-
-    .contactme-icon {
-        font-size: 1.5rem;
-        color: #eeeeee;
-        scale: 1.2;
-    }
+.content button:hover{
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    cursor: white;
+}
